@@ -249,9 +249,9 @@
   {
     "id": "privacy-help",
     "title": "App privacy and retention",
-    "answer": "Read the SplashLens app privacy policy for details about device data, online scanning, account information, and retention.",
+    "answer": "Core field data stays on your device by default; optional account-backed workflows can store server data. AI scans send the chosen image and scan instructions through Cloudflare to Anthropic. Provider retention follows its published policies; immediate deletion is not guaranteed. Read the linked app and website privacy policies for details, or contact support.",
     "source": "/support.html#privacy-help",
-    "lastReviewed": "2026-11-09",
+    "lastReviewed": "2026-11-30",
     "queries": [
       "where is my data stored",
       "where is the privacy policy",

@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-11-30T20:03:24.391Z",
+  "base": "http://127.0.0.1:54593",
+  "articleId": "privacy-help",
+  "answer": "Core field data stays on your device by default; optional account-backed workflows can store server data. AI scans send the chosen image and scan instructions through Cloudflare to Anthropic. Provider retention follows its published policies; immediate deletion is not guaranteed. Read the linked app and website privacy policies for details, or contact support.",
+  "source": "/support.html#privacy-help",
+  "results": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "result": "PASS",
+      "citation": "/support.html#privacy-help"
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "result": "PASS",
+      "citation": "/support.html#privacy-help"
+    },
+    {
+      "viewport": "compact",
+      "width": 320,
+      "height": 568,
+      "result": "PASS",
+      "citation": "/support.html#privacy-help"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-11-30T14:56:19.178Z",
+  "releaseClock": "2026-11-30T14:56:17.678Z",
+  "base": "https://splashlens.com",
+  "published": 63,
+  "scheduled": 57,
+  "latest": "/blog/field-documentation/storm-recovery-recap-keep-the-open-items-visible/",
+  "nextRelease": "2026-12-01T08:00:00-06:00",
+  "checks": [
+    {
+      "path": "/blog-sitemap.xml",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "path": "/blog/feed.xml",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "path": "/blog/field-notes.txt",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "path": "/blog/field-notes/",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "path": "/sitemap-index.xml",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "path": "/blog/field-documentation/storm-recovery-recap-keep-the-open-items-visible/",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "path": "/blog/field-documentation/december-route-reset-compare-planned-and-actual-visits/",
+      "status": 404,
+      "errors": []
+    }
+  ],
+  "scope": "Public delivery only. Search indexing, genuine crawler identity, AI citations, installs and purchases are not established."
+}
